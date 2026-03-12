@@ -55,7 +55,7 @@ pub fn get_category(module_accessor: &app::BattleObjectModuleAccessor) -> i32 {
 }
 
 pub fn is_emulator() -> bool {
-    unsafe { skyline::hooks::getRegionAddress(skyline::hooks::Region::Text) as u64 == 0x8004000 }
+    false
 }
 
 pub unsafe fn try_get_battle_object(battle_object_id: u32) -> Option<&'static app::BattleObject> {
